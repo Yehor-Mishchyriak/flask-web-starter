@@ -16,6 +16,13 @@ On Windows, create the environment with `py -m venv venv` and use `venv\Scripts\
 
 Open [localhost:8000](http://localhost:8000). After installing dependencies, you can also open the repository root in VS Code and run **Tasks: Run Task → Run server in debug mode**.
 
+## Project layout
+
+- `src/backend/` contains the Flask app, routes, logging setup, and SQLite helper.
+- `src/frontend/templates/` contains Jinja pages and their shared layouts.
+- `src/frontend/static/` contains CSS, images, scripts, and video served by Flask.
+- `tests/` is where project tests go.
+
 ## Configuration
 
 The starter page runs without configuration. When you add sessions or use `flash()`, set `SECRET_KEY` to a random secret in a local `.env` file or in your deployment environment. Git ignores `.env` and `instance/`.
